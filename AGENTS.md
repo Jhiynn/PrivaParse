@@ -8,7 +8,7 @@ GitHub Issues on `Jhiynn/PrivaParse`, driven through the `gh` CLI. See `docs/age
 
 ### Triage labels
 
-The five canonical roles, each label string equal to its name. See `docs/agents/triage-labels.md`.
+The six canonical roles, each label string equal to its name. See `docs/agents/triage-labels.md`.
 
 ### Domain docs
 
